@@ -1,38 +1,48 @@
 # Stemanika Olshop
 
-A fashion e-commerce web application built with Laravel. It has a customer-facing storefront and an admin dashboard for managing products, variants, orders and reviews.
+A fashion e-commerce web application built with Laravel. It pairs a warm, editorial storefront with a practical admin dashboard for managing products, variants, orders and reviews.
 
 ![Home](docs/screenshots/home.png)
 
 ## Features
 
 - Product catalog with categories, search and pagination
-- Product detail page with variant (size) selection, stock and ratings
-- Shopping cart and checkout with shipping/payment details
-- Order history and order tracking for customers
+- Product detail page with size variants, live price/stock, gallery and reviews
+- Shopping cart with quantity controls and a checkout dialog
+- Order history, payment status and shipment timeline
 - User registration, login and profile management
-- Admin dashboard: products, categories, variants, customers, ratings and orders
+- Admin dashboard: products, categories, variants, orders, customers and ratings
+
+## Design
+
+The interface follows a quiet-luxury boutique direction: warm paper surfaces, ink and antique-gold accents, Cormorant Garamond display type and Montserrat for UI text. Layouts are responsive down to 390px, with visible focus states and reduced-motion support. The direction is documented in [`design.md`](design.md).
 
 ## Tech Stack
 
 - Laravel 10 / PHP 8.1+
 - MySQL
 - Blade templates
-- Tailwind CSS (CDN), daisyUI and Flowbite
+- Custom CSS design system (`public/css/app.css`) with Google Fonts
 
 ## Screenshots
 
-| Storefront | Product Detail |
+| Storefront | Catalog |
 | --- | --- |
-| ![Gallery](docs/screenshots/gallery.png) | ![Product](docs/screenshots/product.png) |
+| ![Home](docs/screenshots/home.png) | ![Catalog](docs/screenshots/gallery.png) |
 
-| Cart | Login |
+| Product detail | Cart & checkout |
 | --- | --- |
-| ![Cart](docs/screenshots/cart.png) | ![Login](docs/screenshots/login.png) |
+| ![Product](docs/screenshots/product.png) | ![Cart](docs/screenshots/cart.png) |
 
-| Admin Dashboard | Admin Products |
+| Orders | Account |
 | --- | --- |
-| ![Admin dashboard](docs/screenshots/admin-dashboard.png) | ![Admin products](docs/screenshots/admin-products.png) |
+| ![Orders](docs/screenshots/orders.png) | ![Account](docs/screenshots/account.png) |
+
+| Admin dashboard | Admin orders |
+| --- | --- |
+| ![Admin dashboard](docs/screenshots/admin-dashboard.png) | ![Admin orders](docs/screenshots/admin-orders.png) |
+
+More screenshots, including mobile views, are in [`docs/screenshots`](docs/screenshots).
 
 ## Installation
 

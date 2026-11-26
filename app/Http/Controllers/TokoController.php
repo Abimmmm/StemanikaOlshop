@@ -162,7 +162,14 @@ class TokoController extends Controller
         $ratings = Rating::latest()->where('product_id', $id)->get();
         $reviewer = User::whereIn('id', array_column($ratings->toArray(), 'user_id'))->get();
         $variants = ProductVariant::where('product_id', $id)->get();
-        $product = Product::where('category_id',$show->category_id)->take(4)->get();
+        $product = Product::where('category_id', $show->category_id)->where('id', '!=', $id)->take(4)->get();
+        if ($product->count() < 4) {
+            $extra = Product::where('id', '!=', $id)
+                ->whereNotIn('id', $product->pluck('id'))
+                ->take(4 - $product->count())
+                ->get();
+            $product = $product->concat($extra);
+        }
         $cart = CartItems::where('product_id', $show->id)->get();
         $categoryName = Category::where('category_id',$show->category_id)->get(); 
         $recommendRatings = Rating::whereIn('product_id', array_column($product->toArray(), 'id'))->get(); 
@@ -281,10 +288,13 @@ class TokoController extends Controller
         $variants = ProductVariant::whereIn('variant_id', array_column($cart->toArray(), 'variant_id'))->get();
         return view("toko.order", compact('user','product','variants','order','cart'));
     }
-    public function orderDetails($id): View
+    public function orderDetails($id)
     {
         $user = User::find(session('id'));
         $order = Order::where('user_id', session('id'))->get();
+        if (!$order->contains('order_id', (int) $id)) {
+            return redirect()->route('order');
+        }
         $item = OrderItems::where('order_id', $id)->get();
         $product = Product::whereIn('id',array_column($item->toArray(),'product_id'))->get();
         $variant = ProductVariant::whereIn('variant_id',array_column($item->toArray(),'variant_id'))->get();

@@ -11,7 +11,9 @@ class AdminProductVariantController extends Controller
 {
     public function store(Request $request){
         $this->validate($request,[
+            'product_id' => 'required|exists:products,id',
             'name' => 'required',
+            'sku' => 'required|unique:product_variants,sku',
             'stok' => 'required|numeric',
             'price' => 'required|numeric',
             'image' => 'required|mimes:jpeg,jpg,png'
@@ -30,11 +32,12 @@ class AdminProductVariantController extends Controller
         return redirect()->back()->with('message', 'Data berhasil diTambah');
     }
     public function delete($id){
-        $delete = ProductVariant::where('variant_id',$id);
-        Storage::delete('public/image/'. $delete->image);
-        $delete->delete();
+        $delete = ProductVariant::where('variant_id', $id)->first();
+        if ($delete) {
+            Storage::delete('public/image/' . $delete->image);
+            $delete->delete();
+        }
 
-        $variant = ProductVariant::latest()->get();
         return redirect()->back()->with('message', 'Data berhasil dihapus');
     }
     public function update(Request $request){
