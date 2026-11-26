@@ -63,6 +63,8 @@ php artisan serve
 
 Open `http://127.0.0.1:8000`.
 
+If you already have the existing `toko` database, skip `php artisan migrate` and only run `php artisan storage:link`.
+
 ## Admin Access
 
 The demo admin login is defined in `app/Http/Controllers/AdminAuthController.php`:
