@@ -13,7 +13,7 @@
 <body>
 <a class="skip-link" href="#main">Lewati ke konten</a>
 
-<div class="topbar">Koleksi baru telah hadir — temukan busana pilihan untuk hari biasa dan hari istimewa</div>
+<div class="topbar"><div class="wrap"><span><b>Baru</b> — koleksi musim ini sudah tersedia</span><span>Stemanika Olshop / Indonesia</span></div></div>
 
 @php
     $navCartCount = auth()->check()
@@ -35,7 +35,7 @@
         </button>
 
         <a href="{{ route('home') }}" class="brand" aria-label="Stemanika Olshop, kembali ke beranda">
-            <span class="brand__name">STEMANIKA</span>
+            <span class="brand__name">STEMANIKA<sup>®</sup></span>
             <span class="brand__sub">Olshop</span>
         </a>
 
@@ -101,13 +101,14 @@
 </main>
 
 <footer class="site-footer">
+    <div class="footer-wordmark" aria-hidden="true">STEMANIKA</div>
     <div class="wrap footer-grid">
         <div>
             <a href="{{ route('home') }}" class="brand">
-                <span class="brand__name">STEMANIKA</span>
+                <span class="brand__name">STEMANIKA<sup>®</sup></span>
                 <span class="brand__sub">Olshop</span>
             </a>
-            <p>Busana dan aksesoris pilihan dengan potongan yang nyaman dan detail yang tenang.</p>
+            <p>Kemeja, gaun, kerudung, dan aksesoris pilihan. Katalog dan stok diperbarui dari toko.</p>
         </div>
         <div class="footer-col">
             <h4>Jelajahi</h4>

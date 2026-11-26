@@ -10,17 +10,17 @@
 <div class="auth-page">
     <aside class="auth-aside">
         <a href="{{ route('home') }}" class="brand">
-            <span class="brand__name">STEMANIKA</span>
+            <span class="brand__name">STEMANIKA<sup>®</sup></span>
             <span class="brand__sub">Olshop</span>
         </a>
 
         <div>
-            <div class="eyebrow" style="color:#d9b87a">@yield('aside-eyebrow', 'Koleksi Stemanika')</div>
+            <div class="eyebrow">@yield('aside-eyebrow', 'Koleksi Stemanika')</div>
             <h2>@yield('aside-title', 'Busana yang tenang untuk hari yang panjang.')</h2>
             <p>@yield('aside-copy', 'Potongan nyaman, warna yang mudah dipadukan, dan detail yang tidak berlebihan.')</p>
         </div>
 
-        <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(248,243,234,0.55)">
+        <div style="font-family:var(--mono);font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.6)">
             &copy; {{ date('Y') }} Stemanika Olshop
         </div>
     </aside>

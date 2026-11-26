@@ -99,9 +99,9 @@
 
                         <div class="buy-row">
                             @guest
-                                <button class="btn" type="submit">Masuk untuk membeli</button>
+                                <button class="btn btn--gold" type="submit">Masuk untuk membeli</button>
                             @else
-                                <button class="btn" type="submit" @disabled(!$firstAvailable || $firstAvailable->stok < 1)>
+                                <button class="btn btn--gold" type="submit" @disabled(!$firstAvailable || $firstAvailable->stok < 1)>
                                     <x-icon name="shopping-bag" :size="17" />
                                     {{ $firstAvailable && $firstAvailable->stok > 0 ? 'Tambah ke keranjang' : 'Stok habis' }}
                                 </button>

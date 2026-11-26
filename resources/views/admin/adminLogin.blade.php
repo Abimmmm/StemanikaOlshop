@@ -4,8 +4,8 @@
 @section('form-title', 'Admin')
 @section('form-subtitle', 'Masuk ke panel pengelolaan toko.')
 @section('aside-eyebrow', 'Panel toko')
-@section('aside-title', 'Kelola katalog dengan tenang.')
-@section('aside-copy', 'Perbarui produk, varian, pesanan, dan ulasan pelanggan dari satu tempat.')
+@section('aside-title', 'Katalog, pesanan, stok.')
+@section('aside-copy', 'Perbarui produk, varian, pesanan, dan ulasan pelanggan dari satu panel.')
 
 @section('form')
     <form action="{{ route('adminVerify') }}" method="post">

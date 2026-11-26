@@ -10,7 +10,7 @@
 <div class="admin-shell">
     <aside class="admin-rail">
         <a href="{{ route('admin') }}" class="admin-brand">
-            <span class="brand__name">STEMANIKA</span>
+            <span class="brand__name">STEMANIKA<sup>®</sup></span>
             <span class="brand__sub">Admin</span>
         </a>
 

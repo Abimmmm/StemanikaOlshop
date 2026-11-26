@@ -10,7 +10,7 @@
     <a href="{{ route('show', $product->id) }}" class="product-card__media" aria-label="Lihat {{ $product->name }}">
         <img src="{{ asset('/storage/image/' . $product->image) }}" alt="{{ $product->name }}" loading="lazy">
     </a>
-    <div class="product-card__meta">{{ $product->category?->category ?? 'Koleksi' }}</div>
+    <div class="product-card__meta">{{ $product->category?->category ?? 'Koleksi' }} · {{ $variants->where('product_id', $product->id)->count() }} varian</div>
     <h3><a href="{{ route('show', $product->id) }}">{{ $product->name }}</a></h3>
     <div class="product-card__price">
         @if($prices->isNotEmpty())
@@ -24,7 +24,11 @@
         @endif
     </div>
     <div class="product-card__rating">
-        <x-stars :rating="$ratingAvg" />
-        <span>{{ $ratingCount ? number_format($ratingAvg, 1) . ' (' . $ratingCount . ')' : 'Belum ada ulasan' }}</span>
+        @if($ratingCount)
+            <x-stars :rating="$ratingAvg" />
+            <span>{{ number_format($ratingAvg, 1) }} ({{ $ratingCount }})</span>
+        @else
+            <span>Belum ada ulasan</span>
+        @endif
     </div>
 </article>

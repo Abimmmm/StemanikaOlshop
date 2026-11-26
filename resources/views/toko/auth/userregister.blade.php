@@ -3,8 +3,8 @@
 @section('title', 'Buat akun — Stemanika Olshop')
 @section('form-title', 'Buat akun')
 @section('form-subtitle', 'Simpan alamat, pantau pesanan, dan lanjutkan koleksi Anda.')
-@section('aside-title', 'Mulai koleksi Anda bersama Stemanika.')
-@section('aside-copy', 'Satu akun untuk keranjang, riwayat pesanan, dan data pengiriman.')
+@section('aside-title', 'Satu akun. Satu katalog.')
+@section('aside-copy', 'Simpan alamat dan pantau pesanan tanpa mengisi ulang data setiap kali checkout.')
 
 @section('form')
     @if(isset($errorRegister))

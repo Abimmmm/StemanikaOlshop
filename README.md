@@ -15,14 +15,15 @@ A fashion e-commerce web application built with Laravel. It pairs a warm, editor
 
 ## Design
 
-The interface follows a quiet-luxury boutique direction: warm paper surfaces, ink and antique-gold accents, Cormorant Garamond display type and Montserrat for UI text. Layouts are responsive down to 390px, with visible focus states and reduced-motion support. The direction is documented in [`design.md`](design.md).
+The interface is built as a fashion catalog: hard black rules, oversized Anton headlines, numbered products, cobalt actions and mono data labels. It avoids decorative cards, gradients and the generic "luxury beige" template. Layouts are responsive down to 390px, with visible focus states and reduced-motion support. The direction is documented in [`design.md`](design.md).
 
 ## Tech Stack
 
 - Laravel 10 / PHP 8.1+
 - MySQL
 - Blade templates
-- Custom CSS design system (`public/css/app.css`) with Google Fonts
+- Custom CSS design system (`public/css/app.css`)
+- Anton, Outfit and IBM Plex Mono via Google Fonts
 
 ## Screenshots
 

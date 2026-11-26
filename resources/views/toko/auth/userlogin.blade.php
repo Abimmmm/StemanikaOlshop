@@ -3,8 +3,8 @@
 @section('title', 'Masuk — Stemanika Olshop')
 @section('form-title', 'Masuk')
 @section('form-subtitle', 'Lanjutkan belanja dan pantau pesanan Anda.')
-@section('aside-title', 'Kembali ke koleksi yang Anda suka.')
-@section('aside-copy', 'Masuk untuk melihat keranjang, riwayat pesanan, dan alamat pengiriman yang tersimpan.')
+@section('aside-title', 'Pakaian untuk dipakai.')
+@section('aside-copy', 'Masuk untuk menyimpan alamat, melihat riwayat pesanan, dan melanjutkan keranjang.')
 
 @section('form')
     @if(isset($error))

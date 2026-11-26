@@ -1,6 +1,6 @@
 @extends('layouts.shop')
 
-@section('title', 'Stemanika Olshop — Busana pilihan, potongan yang tenang')
+@section('title', 'Stemanika Olshop — Pakaian untuk dipakai')
 
 @section('content')
     @php
@@ -10,13 +10,13 @@
 
     <section class="wrap hero">
         <div>
-            <div class="eyebrow">Koleksi musim ini</div>
-            <h1>Busana yang<br><em>bercerita</em> tenang.</h1>
-            <p class="lede">Potongan yang nyaman, bahan yang terasa baik, dan detail yang tidak berlebihan. Temukan pilihan untuk hari biasa maupun hari istimewa.</p>
+            <div class="eyebrow">Koleksi 01 / 2026</div>
+            <h1>Pakaian<br><em>untuk</em><br>dipakai.</h1>
+            <p class="lede">Kemeja, gaun, kerudung, dan aksesoris pilihan. Foto apa adanya, ukuran jelas, harga transparan.</p>
             <div class="hero__actions">
-                <a href="{{ route('gallery', 1) }}" class="btn">Jelajahi koleksi <x-icon name="arrow-right" :size="16" /></a>
+                <a href="{{ route('gallery', 1) }}" class="btn btn--gold">Lihat koleksi <x-icon name="arrow-right" :size="16" /></a>
                 @if($heroProduct)
-                    <a href="{{ route('show', $heroProduct->id) }}" class="text-link">Lihat favorit minggu ini</a>
+                    <a href="{{ route('show', $heroProduct->id) }}" class="text-link">Produk terbaru</a>
                 @endif
             </div>
         </div>
@@ -37,10 +37,10 @@
     <section class="wrap section--tight">
         <div class="section-head">
             <div>
-                <div class="eyebrow">Mulai dari sini</div>
-                <h2>Kategori pilihan</h2>
+                <div class="eyebrow">Indeks</div>
+                <h2>Kategori</h2>
             </div>
-            <a href="{{ route('gallery', 1) }}" class="text-link">Semua kategori</a>
+            <a href="{{ route('gallery', 1) }}" class="text-link">Semua produk</a>
         </div>
         <div class="category-rail">
             @foreach($category->take(6) as $categoryItem)
@@ -58,9 +58,9 @@
         <div class="section-head">
             <div>
                 <div class="eyebrow">Paling dicari</div>
-                <h2>Produk favorit</h2>
+                <h2>Favorit</h2>
             </div>
-            <p class="muted">Pilihan yang paling sering dilihat dan disimpan oleh pelanggan.</p>
+            <p>Pilihan yang paling sering dilihat dan disimpan pelanggan.</p>
         </div>
         <div class="product-grid product-grid--three">
             @foreach($newproduct as $favorite)
@@ -73,9 +73,9 @@
         <div class="section-head">
             <div>
                 <div class="eyebrow">Baru masuk</div>
-                <h2>Koleksi terbaru</h2>
+                <h2>Baru</h2>
             </div>
-            <a href="{{ route('gallery', 1) }}" class="text-link">Lihat semua</a>
+            <a href="{{ route('gallery', 1) }}" class="text-link">Semua produk</a>
         </div>
         <div class="product-grid">
             @foreach($newArrivals as $arrival)
@@ -87,8 +87,8 @@
     <section class="wrap section">
         <div class="story">
             <div>
-                <div class="eyebrow">Tentang Stemanika</div>
-                <h2>Dibuat untuk dipakai, bukan hanya dipajang.</h2>
+                <div class="eyebrow">Tentang toko</div>
+                <h2>Bahan nyaman. Potongan aman.</h2>
                 <p class="lede">Kami memilih potongan yang mudah dipadukan, bahan yang nyaman dipakai sepanjang hari, dan warna yang tidak cepat membosankan.</p>
             </div>
             <div>

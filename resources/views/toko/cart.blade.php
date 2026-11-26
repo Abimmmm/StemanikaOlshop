@@ -78,7 +78,7 @@
                     <div class="summary__row"><span>Subtotal produk</span><strong id="summarySubtotal">Rp {{ number_format($subtotal, 0, ',', '.') }}</strong></div>
                     <div class="summary__row"><span>Pengiriman</span><strong>Rp {{ number_format($shipping, 0, ',', '.') }}</strong></div>
                     <div class="summary__total"><span>Total</span><strong id="summaryTotal">Rp {{ number_format($subtotal + $shipping, 0, ',', '.') }}</strong></div>
-                    <button class="btn btn--block" type="button" onclick="document.getElementById('checkoutDialog').showModal()">
+                    <button class="btn btn--gold btn--block" type="button" onclick="document.getElementById('checkoutDialog').showModal()">
                         Checkout <x-icon name="arrow-right" :size="16" />
                     </button>
                     <p class="form-note" style="margin-top:12px">Pembayaran dan alamat dikonfirmasi pada langkah berikutnya.</p>
@@ -150,8 +150,8 @@
                 <section class="section--tight">
                     <div class="section-head">
                         <div>
-                            <div class="eyebrow">Sebelum pergi</div>
-                            <h2>Kesempatan terakhir</h2>
+                            <div class="eyebrow">Lainnya</div>
+                            <h2>Produk lain</h2>
                         </div>
                         <a href="{{ route('gallery', 1) }}" class="text-link">Lihat semua</a>
                     </div>
