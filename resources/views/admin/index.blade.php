@@ -29,7 +29,7 @@
     </div>
 
     <div class="admin-grid">
-        <section class="table-wrap">
+        <section class="table-wrap dashboard-recent">
             <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
                 <h2 style="font-size:26px">Pesanan terbaru</h2>
             </div>

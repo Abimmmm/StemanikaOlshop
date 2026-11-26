@@ -10,13 +10,13 @@
 
     <section class="wrap hero">
         <div>
-            <div class="eyebrow">Koleksi 01 / 2026</div>
-            <h1>Pakaian<br><em>untuk</em><br>dipakai.</h1>
-            <p class="lede">Kemeja, gaun, kerudung, dan aksesoris pilihan. Foto apa adanya, ukuran jelas, harga transparan.</p>
+            <div class="eyebrow">Koleksi terbaru</div>
+            <h1>Gaya sehari-hari,<br><em>siap dipakai.</em></h1>
+            <p class="lede">Kemeja, gaun, kerudung, dan aksesoris pilihan. Cek ukuran dan stok langsung sebelum checkout.</p>
             <div class="hero__actions">
-                <a href="{{ route('gallery', 1) }}" class="btn btn--gold">Lihat koleksi <x-icon name="arrow-right" :size="16" /></a>
+                <a href="{{ route('gallery', 1) }}" class="btn btn--gold">Belanja sekarang <x-icon name="arrow-right" :size="16" /></a>
                 @if($heroProduct)
-                    <a href="{{ route('show', $heroProduct->id) }}" class="text-link">Produk terbaru</a>
+                    <a href="{{ route('show', $heroProduct->id) }}" class="text-link">Lihat produk terbaru</a>
                 @endif
             </div>
         </div>
@@ -37,8 +37,8 @@
     <section class="wrap section--tight">
         <div class="section-head">
             <div>
-                <div class="eyebrow">Indeks</div>
-                <h2>Kategori</h2>
+                <div class="eyebrow">Mulai dari sini</div>
+                <h2>Kategori pilihan</h2>
             </div>
             <a href="{{ route('gallery', 1) }}" class="text-link">Semua produk</a>
         </div>
@@ -58,7 +58,7 @@
         <div class="section-head">
             <div>
                 <div class="eyebrow">Paling dicari</div>
-                <h2>Favorit</h2>
+                <h2>Produk favorit</h2>
             </div>
             <p>Pilihan yang paling sering dilihat dan disimpan pelanggan.</p>
         </div>
@@ -73,7 +73,7 @@
         <div class="section-head">
             <div>
                 <div class="eyebrow">Baru masuk</div>
-                <h2>Baru</h2>
+                <h2>Koleksi terbaru</h2>
             </div>
             <a href="{{ route('gallery', 1) }}" class="text-link">Semua produk</a>
         </div>
@@ -88,7 +88,7 @@
         <div class="story">
             <div>
                 <div class="eyebrow">Tentang toko</div>
-                <h2>Bahan nyaman. Potongan aman.</h2>
+                <h2>Belanja tenang, kirim jelas.</h2>
                 <p class="lede">Kami memilih potongan yang mudah dipadukan, bahan yang nyaman dipakai sepanjang hari, dan warna yang tidak cepat membosankan.</p>
             </div>
             <div>
